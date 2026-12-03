@@ -22,3 +22,8 @@ frontend/test-results/
 # Sistema operativo y editores
 .DS_Store
 Thumbs.db
+
+# Backend Node y Playwright
+backend/node_modules/
+backend/playwright-report/
+backend/test-results/
